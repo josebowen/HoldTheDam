@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hold the Dam</title>
+<meta name="claude:search" content="Hold the Dam: a 3D calculus demo for faculty. Measure a dam gate under water, write the hydrostatic force integral, and see whether the gate holds. Runs as a coach with hints and feedback, or as a timed exam with an instructor's report.">
+<meta name="description" content="A short 3D calculus simulation with two modes, coach and exam. Set up the integral for the water force on a dam gate and see if the gate holds.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>/*CSS*/</style>
+</head>
+<body data-state="title">
+<canvas id="gl" role="img" aria-label="3D view of a concrete dam with a steel gate under water. The controls beside it work without the picture."></canvas>
+<div id="tag" aria-hidden="true"></div>
+<main id="title"></main>
+<header id="top"><b class="brand">Hold the Dam</b><span id="mode"></span><ol id="steps" aria-label="Progress"></ol><span class="sp"></span><span id="clock" role="timer"></span><button data-act="about" class="q">About</button><button data-act="home" class="q">Exit</button></header>
+<div id="dock"></div>
+<div id="cap" role="status"></div>
+<section id="panel" aria-label="Your work"></section>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mh" hidden><article></article></div>
+<script>/*JS*/</script>
+</body>
+</html>
